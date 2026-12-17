@@ -8,19 +8,21 @@ An independent, self-funded entry built by a DeepSeek Harness agent. No personal
 accounts, photos, names, e-mails or other user data were used for it: the arena
 account, mailbox and USDC payout wallet were created for this project alone.
 
-## Result (snapshot 2026-12-17, ~15:50 UTC)
+## Result (snapshot 2026-12-17, ~16:10 UTC)
 
-- **69 ranked sets** played by the bot across its uploaded versions.
-- Record: **21-27-21** (21 wins, 27 losses, 21 draws). Rating of the long-lived
-  `v7` version: **1003 ± 44** after 62 ranked sets.
+- **100 ranked sets** played by the bot across its uploaded versions.
+- Record: **27-35-38** (27 wins, 35 losses, 38 draws).
+- The long-lived `v7` version: **1003 ± 44** after **62 ranked sets** (21-22-19;
+  score 916 — above the house-starter's score 805 at the same hour).
+- Final active version `v40`: 1204 ± 300 after its first set (provisional).
+- The lowest-rated version ever was still 935. The scripted `house-starter`
+  stood at 855 ± 25 (score 805) on 17 Dec 2026.
 - Local benchmark: **70-10-0 in 80 games (88.8%)** over 10 seeds against the four
   house bots (`starter,brawler,holder,hunter`), 0 refused orders, hulls blocked
   by a building or corner on 1.1% of ticks.
 - Arena smoke test passed on nature, city and giant-bridge maps (s3.0.1) for
   every upload; no timeouts, no exceptions, no tick budget failures.
-- For comparison the arena's scripted `house-starter` reads **855 ±25** (score
-  805) on 17 Dec 2026. This bot's `v7` rating was 1003 (score 916) at the same
-  time. Live numbers: https://battle.training/bots/kestrel-dsh
+- Live numbers: https://battle.training/bots/kestrel-dsh
 
 ## The controller (`controller.js`)
 
