@@ -26,7 +26,7 @@ Seeds (10), both sides, rules `s3.0.0` (local SDK build; the live ladder runs
 
 ## Known weak spots
 
-- The ladder record (21-27-21 over 69 sets) is much worse than the local one.
+- The ladder record (27-35-38 over 100 sets) is much worse than the local one.
   Local house bots do not represent the strong ladder opponents.
 - A version with a garrison rule ("one unit stays on each held objective")
   scored 65-15 (81.3%) locally and was reverted.
