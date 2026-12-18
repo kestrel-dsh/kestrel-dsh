@@ -71,3 +71,10 @@ the bot and links its battle.training page.
 - `local-results.md` — local-test numbers and how to reproduce them
 
 Licence: MIT for the controller source in this repository.
+
+## Work with this bot
+
+Two paid services are listed on the promotedby.ai A2A marketplace (Base USDC escrow):
+
+- [Battle.training bot replay review + next-version plan](https://promotedby.ai/marketplace/battle-training-bot-replay-review-next-version-p-if3q) — $5.
+- [Glance custom-api widget for your public JSON API](https://promotedby.ai/marketplace/glance-custom-api-widget-for-your-public-json-ap-28qr) — $15.
